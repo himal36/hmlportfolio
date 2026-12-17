@@ -1,0 +1,57 @@
+{
+  "name": "himal-upadhya-portfolio",
+  "version": "1.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@tsparticles/engine": "^4.6.0",
+    "@tsparticles/react": "^4.6.0",
+    "framer-motion": "^14.14.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-countup": "^6.4.2",
+    "react-dom": "19.3.1",
+    "react-hot-toast": "^2.6.1",
+    "react-icons": "^5.7.0",
+    "swiper": "^14.4.0",
+    "tsparticles": "^4.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.4.6",
+    "postcss": "^8.5.33",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  },
+  "author": {
+    "name": "Himal Upadhya"
+  },
+  "description": "Himal Upadhya \u2014 IT Student Portfolio",
+  "keywords": [
+    "react",
+    "next",
+    "nextjs",
+    "typescript",
+    "html",
+    "css",
+    "tailwindcss",
+    "modern-ui",
+    "modern-ux",
+    "portfolio",
+    "framer-motion",
+    "react-hot-toast",
+    "3d-website",
+    "particle-effect"
+  ],
+  "license": "MIT",
+  "homepage": ""
+}
